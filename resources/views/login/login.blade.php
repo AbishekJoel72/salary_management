@@ -10,7 +10,7 @@
             <div class="col-md-12 p-5 d-flex flex-column justify-content-center">
                 <div class="login-form">
                     <h2 class="text-center mb-4 fw-bold">Login</h2>
-                    <form method="POST" action="{{ route('login') }}" class="needs-validation" novalidate>
+                    <form method="POST" action="" class="needs-validation" novalidate>
                         @csrf
                         <input type="hidden" name="login_type" value="true">
 

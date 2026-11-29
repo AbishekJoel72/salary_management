@@ -16,7 +16,7 @@ class RegistrationController extends Controller
             if ($request->login_type) {
                 try {
                     $validate = $request->validate([
-                        'username' => 'required',
+                        'username' => 'required|email',
                         'password' => 'required',
                     ]);
                     if ($validate) {
@@ -47,6 +47,8 @@ class RegistrationController extends Controller
                     return redirect()->back();
                 }
             }
+
+            
         }
 
         return view('login.login');
